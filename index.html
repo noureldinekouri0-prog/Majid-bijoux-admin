@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#0b0b0b">
+  <title>لوحة الإدارة | MAJID BIJOUX</title>
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/admin/admin.css">
+</head>
+<body>
+  <header class="bar">
+    <div class="bar-in">
+      <a class="brand" href="/admin/" dir="ltr" aria-label="MAJID BIJOUX">
+        <svg viewBox="0 0 40 40" width="28" height="28" fill="none" stroke="#c9a24b" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M20 5l12 11-12 19L8 16z"/><path d="M8 16h24M14 16l6-11 6 11-6 19z"/></svg>
+        <span><b>MAJID</b><i>BIJOUX</i></span>
+      </a>
+      <nav class="tabs" role="tablist" aria-label="الأقسام">
+        <button class="tab on" role="tab" id="tabBtnProducts" data-tab="products" aria-selected="true">المنتجات</button>
+        <button class="tab" role="tab" id="tabBtnOrders" data-tab="orders" aria-selected="false">الطلبات <span class="pill" id="newPill" hidden>0</span></button>
+      </nav>
+      <div class="bar-actions">
+        <a class="btn btn-line btn-sm" href="/" target="_blank" rel="noopener">عرض الموقع</a>
+        <button class="btn btn-line btn-sm" id="logoutBtn" type="button">خروج</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section id="stats" class="stats" aria-live="polite"></section>
+
+    <section id="tabProducts" class="panel" role="tabpanel" aria-labelledby="tabBtnProducts">
+      <div class="toolbar">
+        <input id="pSearch" class="input grow" type="search" placeholder="ابحث باسم المنتج…" aria-label="بحث">
+        <select id="pCat" class="input" aria-label="الفئة">
+          <option value="all">كل الفئات</option>
+          <option value="rings">الخواتم</option>
+          <option value="necklaces">القلائد</option>
+          <option value="bracelets">الأساور</option>
+          <option value="earrings">الأقراط</option>
+        </select>
+        <button id="addBtn" class="btn btn-gold" type="button">+ إضافة منتج</button>
+      </div>
+      <div class="table-wrap">
+        <table class="table" id="pTable">
+          <thead>
+            <tr>
+              <th>الصورة</th><th>المنتج</th><th>الفئة</th><th>السعر</th><th>المخزون</th><th>الظهور</th><th>إجراءات</th>
+            </tr>
+          </thead>
+          <tbody id="pBody"></tbody>
+        </table>
+      </div>
+      <p class="hint">المخزون الفارغ = غير متتبَّع (المنتج متوفر دائماً). السعر الفارغ = «السعر عند الطلب». كل تعديل يُحفظ في قاعدة البيانات فوراً.</p>
+    </section>
+
+    <section id="tabOrders" class="panel" role="tabpanel" aria-labelledby="tabBtnOrders" hidden>
+      <div class="toolbar">
+        <div class="chips" id="oFilters"></div>
+        <button id="refreshBtn" class="btn btn-line btn-sm" type="button">تحديث</button>
+      </div>
+      <div id="oList" class="orders"></div>
+      <p class="hint">يُخصم المخزون تلقائياً عند وصول الطلب، ويعود تلقائياً إذا حوّلتَ الطلب إلى «ملغى».</p>
+    </section>
+  </main>
+
+  <div id="modalRoot"></div>
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <script src="/js/config.js"></script>
+  <script src="/admin/admin.js"></script>
+</body>
+</html>

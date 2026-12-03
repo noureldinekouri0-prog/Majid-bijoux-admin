@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#0b0b0b">
+  <title>تسجيل الدخول | MAJID BIJOUX</title>
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/admin/admin.css">
+</head>
+<body class="login-body">
+  <main class="login-card">
+    <div class="brand brand-lg" dir="ltr">
+      <svg viewBox="0 0 40 40" width="40" height="40" fill="none" stroke="#c9a24b" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M20 5l12 11-12 19L8 16z"/><path d="M8 16h24M14 16l6-11 6 11-6 19z"/></svg>
+      <span><b>MAJID</b><i>BIJOUX</i></span>
+    </div>
+    <h1>لوحة الإدارة</h1>
+    <p class="sub">للمدير فقط</p>
+
+    <form id="loginForm" autocomplete="on">
+      <label for="pw">كلمة المرور</label>
+      <input id="pw" name="password" type="password" autocomplete="current-password" required autofocus>
+      <p id="err" class="form-err" role="alert"></p>
+      <button id="btn" class="btn btn-gold block" type="submit">دخول</button>
+    </form>
+    <a class="back" href="/">← العودة إلى الموقع</a>
+  </main>
+  <script src="/admin/login.js"></script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="Bague / خاتم">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="38%" r="80%"><stop offset="0" stop-color="#2b2315"/><stop offset="1" stop-color="#090909"/></radialGradient>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6e3a6"/><stop offset=".5" stop-color="#c9a24b"/><stop offset="1" stop-color="#7d5d1b"/></linearGradient>
+    <linearGradient id="d" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#c9d1da"/></linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <ellipse cx="400" cy="672" rx="190" ry="18" fill="#000" opacity=".5"/>
+  <circle cx="400" cy="490" r="165" fill="none" stroke="url(#g)" stroke-width="28"/>
+  <circle cx="400" cy="490" r="143" fill="none" stroke="#fff" stroke-opacity=".12" stroke-width="2"/>
+  <path d="M370 322 L350 290 M430 322 L450 290" stroke="url(#g)" stroke-width="10" stroke-linecap="round"/>
+  <polygon points="350,215 450,215 495,275 305,275" fill="url(#d)"/>
+  <polygon points="305,275 495,275 400,355" fill="url(#d)" opacity=".92"/>
+  <g stroke="#0b0b0b" stroke-opacity=".28" stroke-width="2" fill="none">
+    <path d="M350 215 L370 275 L400 355 M450 215 L430 275 L400 355 M370 275 L430 275 M350 215 L305 275 M450 215 L495 275"/>
+  </g>
+  <g fill="#f6e3a6">
+    <path d="M610 190 l8 22 22 8 -22 8 -8 22 -8 -22 -22 -8 22 -8z"/>
+    <path d="M170 300 l5 14 14 5 -14 5 -5 14 -5 -14 -14 -5 14 -5z" opacity=".8"/>
+    <path d="M590 420 l4 10 10 4 -10 4 -4 10 -4 -10 -10 -4 10 -4z" opacity=".6"/>
+  </g>
+  <text x="400" y="758" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" letter-spacing="3" fill="#c9a24b" opacity=".55">IMAGE TEMPORAIRE · صورة مؤقتة</text>
+</svg>

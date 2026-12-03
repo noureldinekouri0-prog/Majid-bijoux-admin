@@ -1,0 +1,17 @@
+# MAJID BIJOUX — إعداد Cloudflare Pages
+# الأسرار (كلمة المرور) لا توضع هنا أبداً؛ تُضاف من لوحة Cloudflare (راجع README.md).
+
+name = "majid-bijoux"
+compatibility_date = "2024-11-01"
+pages_build_output_dir = "public"
+
+# قاعدة البيانات D1 (المنتجات والطلبات). الاسم DB ثابت — الكود يعتمد عليه.
+[[d1_databases]]
+binding = "DB"
+database_name = "majid-bijoux-db"
+database_id = "ضع-هنا-Database-ID-الذي-تحصل-عليه-عند-إنشاء-القاعدة"
+
+# مخزن الصور R2. الاسم IMAGES ثابت — الكود يعتمد عليه.
+[[r2_buckets]]
+binding = "IMAGES"
+bucket_name = "majid-bijoux-images"

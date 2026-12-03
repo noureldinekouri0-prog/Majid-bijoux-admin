@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="Boucles d'oreilles / أقراط">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="38%" r="80%"><stop offset="0" stop-color="#2b2315"/><stop offset="1" stop-color="#090909"/></radialGradient>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6e3a6"/><stop offset=".5" stop-color="#c9a24b"/><stop offset="1" stop-color="#7d5d1b"/></linearGradient>
+    <linearGradient id="d" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#c9d1da"/></linearGradient>
+    <g id="e">
+      <circle cx="0" cy="230" r="17" fill="none" stroke="url(#g)" stroke-width="6"/>
+      <path d="M0 247 V300" stroke="url(#g)" stroke-width="6" stroke-linecap="round"/>
+      <circle cx="0" cy="312" r="13" fill="url(#g)"/>
+      <path d="M0 330 C72 420 72 520 0 575 C-72 520 -72 420 0 330 Z" fill="url(#g)"/>
+      <path d="M0 368 C40 422 40 482 0 525 C-40 482 -40 422 0 368 Z" fill="url(#d)"/>
+    </g>
+  </defs>
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <use href="#e" x="285"/>
+  <use href="#e" x="515"/>
+  <g fill="#f6e3a6">
+    <path d="M660 180 l8 22 22 8 -22 8 -8 22 -8 -22 -22 -8 22 -8z"/>
+    <path d="M120 620 l5 14 14 5 -14 5 -5 14 -5 -14 -14 -5 14 -5z" opacity=".7"/>
+  </g>
+  <text x="400" y="758" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" letter-spacing="3" fill="#c9a24b" opacity=".55">IMAGE TEMPORAIRE · صورة مؤقتة</text>
+</svg>

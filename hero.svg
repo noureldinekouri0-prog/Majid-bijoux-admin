@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" role="img" aria-label="MAJID BIJOUX">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#c9a24b" stop-opacity=".28"/><stop offset="1" stop-color="#c9a24b" stop-opacity="0"/></radialGradient>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6e3a6"/><stop offset=".5" stop-color="#c9a24b"/><stop offset="1" stop-color="#7d5d1b"/></linearGradient>
+    <linearGradient id="d" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#c9d1da"/></linearGradient>
+  </defs>
+  <circle cx="450" cy="450" r="430" fill="url(#glow)"/>
+  <circle cx="450" cy="450" r="360" fill="none" stroke="#c9a24b" stroke-opacity=".25" stroke-width="1.5"/>
+  <circle cx="450" cy="450" r="300" fill="none" stroke="#c9a24b" stroke-opacity=".15" stroke-width="1.5" stroke-dasharray="3 9"/>
+  <ellipse cx="450" cy="738" rx="215" ry="20" fill="#000" opacity=".5"/>
+  <circle cx="450" cy="540" r="185" fill="none" stroke="url(#g)" stroke-width="32"/>
+  <circle cx="450" cy="540" r="160" fill="none" stroke="#fff" stroke-opacity=".12" stroke-width="2"/>
+  <path d="M418 358 L396 322 M482 358 L504 322" stroke="url(#g)" stroke-width="11" stroke-linecap="round"/>
+  <polygon points="395,238 505,238 556,305 344,305" fill="url(#d)"/>
+  <polygon points="344,305 556,305 450,395" fill="url(#d)" opacity=".92"/>
+  <path d="M395 238 L418 305 L450 395 M505 238 L482 305 L450 395 M418 305 L482 305 M395 238 L344 305 M505 238 L556 305" stroke="#0b0b0b" stroke-opacity=".28" stroke-width="2" fill="none"/>
+  <g fill="#f6e3a6">
+    <path d="M700 170 l10 28 28 10 -28 10 -10 28 -10 -28 -28 -10 28 -10z"/>
+    <path d="M170 250 l6 18 18 6 -18 6 -6 18 -6 -18 -18 -6 18 -6z" opacity=".85"/>
+    <path d="M740 560 l5 14 14 5 -14 5 -5 14 -5 -14 -14 -5 14 -5z" opacity=".65"/>
+    <path d="M230 700 l5 14 14 5 -14 5 -5 14 -5 -14 -14 -5 14 -5z" opacity=".55"/>
+  </g>
+</svg>

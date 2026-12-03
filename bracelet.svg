@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="Bracelet / سوار">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="38%" r="80%"><stop offset="0" stop-color="#2b2315"/><stop offset="1" stop-color="#090909"/></radialGradient>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6e3a6"/><stop offset=".5" stop-color="#c9a24b"/><stop offset="1" stop-color="#7d5d1b"/></linearGradient>
+    <linearGradient id="d" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#c9d1da"/></linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <ellipse cx="400" cy="640" rx="250" ry="22" fill="#000" opacity=".45"/>
+  <ellipse cx="400" cy="420" rx="250" ry="150" fill="none" stroke="url(#g)" stroke-width="36"/>
+  <ellipse cx="400" cy="420" rx="226" ry="130" fill="none" stroke="#fff" stroke-opacity=".12" stroke-width="2"/>
+  <g fill="url(#d)" stroke="url(#g)" stroke-width="5">
+    <circle cx="616" cy="495" r="17"/>
+    <circle cx="525" cy="550" r="17"/>
+    <circle cx="400" cy="570" r="19"/>
+    <circle cx="275" cy="550" r="17"/>
+    <circle cx="184" cy="495" r="17"/>
+  </g>
+  <g fill="#f6e3a6">
+    <path d="M640 200 l8 22 22 8 -22 8 -8 22 -8 -22 -22 -8 22 -8z"/>
+    <path d="M150 230 l5 14 14 5 -14 5 -5 14 -5 -14 -14 -5 14 -5z" opacity=".75"/>
+  </g>
+  <text x="400" y="758" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" letter-spacing="3" fill="#c9a24b" opacity=".55">IMAGE TEMPORAIRE · صورة مؤقتة</text>
+</svg>
